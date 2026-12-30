@@ -1,0 +1,8 @@
+{
+ "required": true,
+ "package": "dev.quarry.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": ["MiningInput"],
+ "injectors": {"defaultRequire": 1}
+}
+

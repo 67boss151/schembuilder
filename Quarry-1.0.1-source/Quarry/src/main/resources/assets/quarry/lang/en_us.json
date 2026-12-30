@@ -1,0 +1,8 @@
+{
+ "category.quarry":"Quarry",
+ "key.quarry.panel":"Open workshop",
+ "key.quarry.pause":"Pause or resume",
+ "key.quarry.stop":"Stop automation",
+ "key.quarry.a":"Select first corner",
+ "key.quarry.b":"Select second corner"
+}

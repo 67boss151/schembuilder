@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "quarry",
+  "version": "1.0.1+1.21.4",
+  "name": "Quarry",
+  "description": "Litematic construction, area excavation and material planning.",
+  "mixins":["quarry.mixins.json"],"environment": "client",
+  "entrypoints": {"client":["dev.quarry.Quarry"]},
+  "depends": {"fabricloader":">=0.16.10","minecraft":"1.21.4","java":">=21","fabric-api":"*"}
+}
+
